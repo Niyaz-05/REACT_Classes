@@ -1,3 +1,5 @@
+import Header from "./components/Header"
+import Hero from "./pages/Hero"
 
 function App() {
 
@@ -5,13 +7,13 @@ function App() {
     <>
       <h1 style= {{background : "maroon", border : "2px", color:"beige", textAlign:"center", borderRadius:"4px"}}>Niyaz</h1>
 
-                                        
-
-
+                                      
       <br/>
 
-      <p></p>        
-    
+      <Header/>
+      <main>
+        <Hero/>
+      </main>
     </>
 
   
